@@ -1,0 +1,9 @@
+{
+  "plantuml.render": "Local",
+  "plantuml.server": "",
+  "plantuml.jar": "/Users/tony/Code/plantuml-1.2025.9.jar",
+  "plantuml.commandArgs": [
+    "-DGRAPHVIZ_DOT=/opt/homebrew/bin/dot"
+  ],
+  "markdown-preview-enhanced.plantumlJarPath": "/Users/tony/Code/plantuml-1.2025.9.jar"
+}
